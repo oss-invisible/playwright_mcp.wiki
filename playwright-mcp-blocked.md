@@ -1,6 +1,6 @@
 # Playwright MCP session getting blocked
 
-<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/playwright-mcp-blocked.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright_mcp/releases/download/article-views/playwright-mcp-blocked.png" width="1" height="1" alt="">
 
 "Blocked" covers four failures that look the same from inside a chat window and
 need completely different responses. Getting the attribution right is most of
@@ -105,7 +105,7 @@ a datacenter address.
 ## Sources
 
 - [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp), retrieved 2026-09-10, for the snapshot model and the isolation options.
-- The engine wiki's [how to test bot detection](https://github.com/feder-cr/invisible_playwright/wiki/how-to-test-bot-detection) for running the comparison yourself.
+- The engine wiki's [how to test bot detection](https://github.com/oss-invisible/playwright/wiki/how-to-test-bot-detection) for running the comparison yourself.
 
 ---
 

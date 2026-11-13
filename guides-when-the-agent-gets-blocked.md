@@ -1,6 +1,6 @@
 # When the Agent Gets Blocked
 
-<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/guides-when-the-agent-gets-blocked.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright_mcp/releases/download/article-views/guides-when-the-agent-gets-blocked.png" width="1" height="1" alt="">
 
 An AI agent that browses the web inherits every way a browser can be detected,
 plus a few tells of its own: the rhythm of a think-act loop, the volume of a
@@ -9,7 +9,7 @@ which is which, because the fix is different for each - and some of them are
 not fixable from the agent at all.
 
 The mechanism layer lives on the
-[invisible_playwright wiki](https://github.com/feder-cr/invisible_playwright/wiki),
+[invisible_playwright wiki](https://github.com/oss-invisible/playwright/wiki),
 which documents the fingerprinting surfaces and the detection vendors in
 depth. The pages here stay at the level of the agent: what happened, what to
 check, in what order.

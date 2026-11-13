@@ -1,6 +1,6 @@
 # AI browser agent with a local LLM: what changes
 
-<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/ai-browser-agent-local-llm.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright_mcp/releases/download/article-views/ai-browser-agent-local-llm.png" width="1" height="1" alt="">
 
 A local model changes exactly one thing about this browser: where the model runs.
 invisible_playwright_mcp's own interface only ever calls OpenRouter, there is no local-model flag. To
@@ -35,8 +35,8 @@ The attachment mechanics do not change based on where the model lives. The
 shape, even though Claude Code's own model is hosted rather than local:
 
 ```bash
-claude plugin marketplace add feder-cr/invisible_playwright_mcp
-claude plugin install invisible-playwright-mcp@feder-cr
+claude plugin marketplace add oss-invisible/playwright_mcp
+claude plugin install invisible-playwright-mcp@oss-invisible
 ```
 
 Two commands, once, and the browser's tools show up in that client from then on. A
@@ -138,7 +138,7 @@ fault regardless of any model; if not, the model was the variable.
 
 Retrieved 2026-09-05.
 
-- [feder-cr/invisible_playwright_mcp](https://github.com/feder-cr/invisible_playwright_mcp), this repository's README,
+- [oss-invisible/playwright_mcp](https://github.com/oss-invisible/playwright_mcp), this repository's README,
   `src/invisible_playwright_mcp/llm.py` (the hardcoded OpenRouter base URL and default model) and
   `src/invisible_playwright_mcp/cli.py` (the `ui` command's key requirement and its own note that
   driving the browser without a model at all is the `invisible_playwright` library's
@@ -146,7 +146,7 @@ Retrieved 2026-09-05.
 
 ---
 
-*From the [invisible_playwright_mcp](https://github.com/feder-cr/invisible_playwright_mcp) wiki. This interface has
+*From the [invisible_playwright_mcp](https://github.com/oss-invisible/playwright_mcp) wiki. This interface has
 never had a local-model flag to remove; the local route has always run through a
 different client entirely, and that is worth saying plainly before anyone goes
 looking for a setting that isn't there.*

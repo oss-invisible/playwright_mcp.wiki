@@ -1,6 +1,6 @@
 # Using an AI agent to hunt for apartments
 
-<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/ai-apartment-hunting.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright_mcp/releases/download/article-views/ai-apartment-hunting.png" width="1" height="1" alt="">
 
 Apartment hunting is a reading problem wearing a browsing costume. The work
 is not clicking through listings; it is holding forty of them in your head
@@ -165,7 +165,7 @@ binding, human reviews and submits. See
 
 All retrieved 2026-09-03.
 
-- The [invisible_playwright_mcp README](https://github.com/feder-cr/invisible_playwright_mcp#readme), for the
+- The [invisible_playwright_mcp README](https://github.com/oss-invisible/playwright_mcp#readme), for the
   `uvx invisible-playwright-mcp ui` command, the MCP path for assistants, and the profile and
   proxy behavior (updated for invisible_playwright_mcp 0.3.0, which removed the `do`
   subcommand).
@@ -188,7 +188,7 @@ back.
 
 ---
 
-*From the [invisible_playwright_mcp](https://github.com/feder-cr/invisible_playwright_mcp) wiki. The agent
+*From the [invisible_playwright_mcp](https://github.com/oss-invisible/playwright_mcp) wiki. The agent
 reads the listings; you still take the viewing - and the flat with the
 suspiciously wide-angle photos is still small.*
 

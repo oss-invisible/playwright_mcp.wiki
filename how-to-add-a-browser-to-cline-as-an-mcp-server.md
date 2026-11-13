@@ -1,6 +1,6 @@
 # How to add a browser to Cline as an MCP server
 
-<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/how-to-add-a-browser-to-cline-as-an-mcp-server.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright_mcp/releases/download/article-views/how-to-add-a-browser-to-cline-as-an-mcp-server.png" width="1" height="1" alt="">
 
 Cline, the open-source coding agent that lives in VS Code, takes its MCP
 servers as JSON entries under an `mcpServers` key, edited from inside the
@@ -169,7 +169,7 @@ All retrieved 2026-09-03.
   transport picture.
 - [The MCP server page](mcp-server), for the config block, the tool list, the environment
   variables and the engine-download behavior.
-- [feder-cr/invisible_playwright_mcp](https://github.com/feder-cr/invisible_playwright_mcp), plus its README in
+- [oss-invisible/playwright_mcp](https://github.com/oss-invisible/playwright_mcp), plus its README in
   this repository, for the platform boundary and the shared engine cache.
 
 **See also:** [running invisible_playwright_mcp with Claude Code](how-to-use-a-playwright-mcp-server-with-claude-code),
@@ -179,7 +179,7 @@ All retrieved 2026-09-03.
 
 ---
 
-*From the [invisible_playwright_mcp](https://github.com/feder-cr/invisible_playwright_mcp) wiki. Fourth client,
+*From the [invisible_playwright_mcp](https://github.com/oss-invisible/playwright_mcp) wiki. Fourth client,
 same block, same README: the config canon lives in one place on purpose, and
 this page is the tour around it, not a copy of it.*
 

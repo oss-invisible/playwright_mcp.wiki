@@ -1,6 +1,6 @@
 # Seeing a page as it appears in another country
 
-<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/see-a-page-from-another-country.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright_mcp/releases/download/article-views/see-a-page-from-another-country.png" width="1" height="1" alt="">
 
 Plenty of pages are not one page. Prices, availability, delivery options, tax
 display, the legal text and sometimes the whole layout depend on where the
@@ -100,7 +100,7 @@ And a datacentre address in the right country is still a datacentre address,
 which some sites treat differently from a residential one for reasons that have
 nothing to do with geography. That is a separate subject with its own page on the
 engine side:
-[ASN and IP reputation](https://github.com/feder-cr/invisible_playwright/wiki/asn-and-ip-reputation-in-bot-detection).
+[ASN and IP reputation](https://github.com/oss-invisible/playwright/wiki/asn-and-ip-reputation-in-bot-detection).
 
 ## Short answers to the questions that lead here
 

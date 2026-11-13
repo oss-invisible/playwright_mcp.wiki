@@ -1,6 +1,6 @@
 # Should you log your AI agent into your accounts?
 
-<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/should-you-log-your-ai-agent-into-accounts.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright_mcp/releases/download/article-views/should-you-log-your-ai-agent-into-accounts.png" width="1" height="1" alt="">
 
 Yes, if you treat the login as a capability grant, not a formality: a session
 lets the agent do anything you could do while signed in, including a misread
@@ -146,7 +146,7 @@ choices instead.
 
 All retrieved 2026-09-05 unless noted.
 
-- [feder-cr/invisible_playwright_mcp](https://github.com/feder-cr/invisible_playwright_mcp), this repository's
+- [oss-invisible/playwright_mcp](https://github.com/oss-invisible/playwright_mcp), this repository's
   README, for the `--profile-dir` option and the "Using it responsibly"
   section, read in the working tree 2026-09-05.
 - OWASP GenAI Security Project, "LLM01:2025 Prompt Injection",
@@ -157,7 +157,7 @@ All retrieved 2026-09-05 unless noted.
 
 ---
 
-*From the [invisible_playwright_mcp](https://github.com/feder-cr/invisible_playwright_mcp) wiki. The mitigations
+*From the [invisible_playwright_mcp](https://github.com/oss-invisible/playwright_mcp) wiki. The mitigations
 above match the project's own README: read the terms, respect rate limits,
 and do not submit anything a human has not read.*
 

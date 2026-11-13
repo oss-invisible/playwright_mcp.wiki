@@ -1,6 +1,6 @@
 # Automating LinkedIn posts: read this first
 
-<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/automating-linkedin-posts-read-this-first.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright_mcp/releases/download/article-views/automating-linkedin-posts-read-this-first.png" width="1" height="1" alt="">
 
 "Automate LinkedIn posts" is a search a lot of people make on their way to a
 browser agent, and the honest first page for that search is not a tutorial. You
@@ -185,7 +185,7 @@ the rest of [Using the Agent](guides-using-the-agent).
 
 ---
 
-*From the [invisible_playwright_mcp](https://github.com/feder-cr/invisible_playwright_mcp) wiki. The social series
+*From the [invisible_playwright_mcp](https://github.com/oss-invisible/playwright_mcp) wiki. The social series
 has a page per platform; this is the platform where the honest page is the one
 that tells you why there is no walkthrough.*
 

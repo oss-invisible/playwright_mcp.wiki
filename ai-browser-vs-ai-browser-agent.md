@@ -1,6 +1,6 @@
 # AI browser vs AI browser agent: which one do you want?
 
-<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/ai-browser-vs-ai-browser-agent.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright_mcp/releases/download/article-views/ai-browser-vs-ai-browser-agent.png" width="1" height="1" alt="">
 
 The two terms get used interchangeably and they name opposite things. An
 **AI browser** is a browser you use, with an AI built into the window:
@@ -14,7 +14,7 @@ actually exists on each side as of September 2026, and gives you the
 test.
 
 Disclosure, as on every comparison here: this wiki belongs to
-[invisible_playwright_mcp](https://github.com/feder-cr/invisible_playwright_mcp), an open-source project on
+[invisible_playwright_mcp](https://github.com/oss-invisible/playwright_mcp), an open-source project on
 the agent side of the line. Product statuses below were verified against
 vendors' pages and coverage on 2026-09-03.
 
@@ -179,7 +179,7 @@ agents that sit above both categories.
 
 ---
 
-*From the maintainers of [invisible_playwright_mcp](https://github.com/feder-cr/invisible_playwright_mcp), an
+*From the maintainers of [invisible_playwright_mcp](https://github.com/oss-invisible/playwright_mcp), an
 open-source AI browser agent - the side of this page's line we live on,
 which is why the browser side above is described entirely in its vendors'
 own verified terms.*

@@ -1,6 +1,6 @@
 # AI browser agent vs n8n, Zapier and Make
 
-<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/ai-browser-agent-vs-no-code-automation.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright_mcp/releases/download/article-views/ai-browser-agent-vs-no-code-automation.png" width="1" height="1" alt="">
 
 These are not really competitors. They sit at different layers of the same
 stack. n8n, Zapier and Make connect systems that already speak an API and
@@ -91,7 +91,7 @@ they ship. That is the node the agent hangs off.
 
 ## One sentence on where we stand
 
-This wiki maintains [invisible_playwright_mcp](https://github.com/feder-cr/invisible_playwright_mcp), a
+This wiki maintains [invisible_playwright_mcp](https://github.com/oss-invisible/playwright_mcp), a
 browser agent, so take the case for the no-connector path above with that
 in mind.
 
@@ -141,7 +141,7 @@ faster than a wiki page does.
 
 ---
 
-*From the [invisible_playwright_mcp](https://github.com/feder-cr/invisible_playwright_mcp) wiki. invisible_playwright_mcp is a
+*From the [invisible_playwright_mcp](https://github.com/oss-invisible/playwright_mcp) wiki. invisible_playwright_mcp is a
 browser agent, and this page's first real section tells you to use a
 no-code platform instead when a connector exists.*
 

@@ -1,6 +1,6 @@
 # Posting to Facebook with an AI agent
 
-<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/post-to-facebook-with-an-ai-agent.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright_mcp/releases/download/article-views/post-to-facebook-with-an-ai-agent.png" width="1" height="1" alt="">
 
 Whether an AI agent should post to Facebook for you depends on one question
 with a verifiable answer: are you posting as a Page or as a personal profile?
@@ -176,7 +176,7 @@ All retrieved 2026-09-03.
   for the endpoint, permissions and the scheduling window.
 - [Graph API reference: User/feed](https://developers.facebook.com/docs/graph-api/reference/user/feed/),
   for the create operation being unavailable on the personal-profile edge.
-- [feder-cr/invisible_playwright_mcp](https://github.com/feder-cr/invisible_playwright_mcp), plus its README and
+- [oss-invisible/playwright_mcp](https://github.com/oss-invisible/playwright_mcp), plus its README and
   source in this repository, for `--profile-dir`, the real-input-events
   behavior, the absence of a file-upload tool, and the human-review rule.
 
@@ -188,7 +188,7 @@ rest of [Using the Agent](guides-using-the-agent).
 
 ---
 
-*From the [invisible_playwright_mcp](https://github.com/feder-cr/invisible_playwright_mcp) wiki. The rule about
+*From the [invisible_playwright_mcp](https://github.com/oss-invisible/playwright_mcp) wiki. The rule about
 keeping the final click human is not legal decoration; it is how the
 maintainer uses the agent on accounts that matter to him.*
 

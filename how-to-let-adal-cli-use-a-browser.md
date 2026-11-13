@@ -1,6 +1,6 @@
 # How to let the AdaL CLI use a browser
 
-<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/how-to-let-adal-cli-use-a-browser.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright_mcp/releases/download/article-views/how-to-let-adal-cli-use-a-browser.png" width="1" height="1" alt="">
 
 AdaL is a coding agent that lives in the terminal, from SylphAI. It adds MCP
 servers with a slash command rather than a config file: there is no JSON to
@@ -192,7 +192,7 @@ All retrieved 2026-09-21.
 - [The MCP server page](mcp-server), for the
   config block, the tool list, the environment variables, the engine-download
   behavior and the "added is not connected" warning.
-- [feder-cr/invisible_playwright_mcp](https://github.com/feder-cr/invisible_playwright_mcp), plus its README in
+- [oss-invisible/playwright_mcp](https://github.com/oss-invisible/playwright_mcp), plus its README in
   this repository, for the platform boundary and the shared engine cache.
 
 **See also:** [using a Playwright MCP server with Claude Code](how-to-use-a-playwright-mcp-server-with-claude-code),
@@ -202,7 +202,7 @@ All retrieved 2026-09-21.
 
 ---
 
-*From the [invisible_playwright_mcp](https://github.com/feder-cr/invisible_playwright_mcp) wiki. AdaL takes
+*From the [invisible_playwright_mcp](https://github.com/oss-invisible/playwright_mcp) wiki. AdaL takes
 the browser with one slash command and no config file, and the config canon
 still lives in one place on purpose: this page is the tour around it, not a
 copy of it.*

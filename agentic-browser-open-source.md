@@ -1,6 +1,6 @@
 # Open-source agentic browsers
 
-<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/agentic-browser-open-source.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright_mcp/releases/download/article-views/agentic-browser-open-source.png" width="1" height="1" alt="">
 
 Most of the browsers people mean by "agentic browser" are closed products with a
 free tier. The open-source part of the field is real but sits mostly one layer
@@ -128,7 +128,7 @@ here after something stopped working.
 
 ---
 
-*Written while maintaining [invisible_playwright_mcp](https://github.com/feder-cr/invisible_playwright_mcp), which
+*Written while maintaining [invisible_playwright_mcp](https://github.com/oss-invisible/playwright_mcp), which
 appears in layer 3. It is listed where it belongs rather than first, and the
 sentence describing what it does not fix is the same one we would want from
 somebody else's page.*

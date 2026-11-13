@@ -1,6 +1,6 @@
 # How to write a task an AI browser agent can follow
 
-<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/writing-tasks-for-an-ai-browser-agent.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright_mcp/releases/download/article-views/writing-tasks-for-an-ai-browser-agent.png" width="1" height="1" alt="">
 
 Name the exact starting URL instead of asking it to search, say what "done"
 looks like, and state the output shape you want. Tell it what to do when
@@ -153,13 +153,13 @@ chose.
 
 All retrieved 2026-09-05.
 
-- [feder-cr/invisible_playwright_mcp](https://github.com/feder-cr/invisible_playwright_mcp), this repository's
+- [oss-invisible/playwright_mcp](https://github.com/oss-invisible/playwright_mcp), this repository's
   README, for the Hacker News and flight-fare example prompts, both read in
   the working tree 2026-09-05.
 
 ---
 
-*From the [invisible_playwright_mcp](https://github.com/feder-cr/invisible_playwright_mcp) wiki. Every
+*From the [invisible_playwright_mcp](https://github.com/oss-invisible/playwright_mcp) wiki. Every
 before/after pair above follows the same shape the project's own README
 uses in its worked example: name the page, name the finish line, name the
 shape of the answer.*

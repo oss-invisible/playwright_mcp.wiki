@@ -1,6 +1,6 @@
 # Browser problem or model problem?
 
-<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/browser-problem-or-model-problem.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright_mcp/releases/download/article-views/browser-problem-or-model-problem.png" width="1" height="1" alt="">
 
 When an agent task fails, one of two very different things broke: the browser
 side (the page never arrived, or arrived hostile) or the model side (the page
@@ -185,13 +185,13 @@ which is a certainty no model-driven run gives you.
 
 All retrieved 2026-09-03, except the loop itself, re-read 2026-09-08.
 
-- [feder-cr/invisible_playwright_mcp](https://github.com/feder-cr/invisible_playwright_mcp), this repository's
+- [oss-invisible/playwright_mcp](https://github.com/oss-invisible/playwright_mcp), this repository's
   source: `src/invisible_playwright_mcp/agent.py` (the shared loop, which runs until the model
   stops calling tools and has no turn ceiling, and the invalid-arguments
   retry), `src/invisible_playwright_mcp/web.py` (the task handle, the stop button and the cancel
   that lands at the next tool call), and the README (the engine download and
   prefetch command).
-- [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+- [invisible_playwright](https://github.com/oss-invisible/playwright),
   the engine as a library; the replay snippet above was executed against
   books.toscrape.com on 2026-09-03 and printed the line quoted.
 
@@ -201,7 +201,7 @@ All retrieved 2026-09-03, except the loop itself, re-read 2026-09-08.
 
 ---
 
-*From the [invisible_playwright_mcp](https://github.com/feder-cr/invisible_playwright_mcp) wiki. The model-free
+*From the [invisible_playwright_mcp](https://github.com/oss-invisible/playwright_mcp) wiki. The model-free
 replay is how the maintainer runs this exact split while debugging; the wrong
 first version of the snippet above is left described because that is how it
 went.*

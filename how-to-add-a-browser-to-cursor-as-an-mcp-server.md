@@ -1,6 +1,6 @@
 # How to add a browser to Cursor as an MCP server
 
-<img src="https://github.com/feder-cr/invisible_playwright_mcp/releases/download/article-views/how-to-add-a-browser-to-cursor-as-an-mcp-server.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright_mcp/releases/download/article-views/how-to-add-a-browser-to-cursor-as-an-mcp-server.png" width="1" height="1" alt="">
 
 Cursor reads MCP servers from a JSON file, at one of two levels its docs
 define: `.cursor/mcp.json` inside a project, for tools scoped to that project,
@@ -176,7 +176,7 @@ All retrieved 2026-09-03.
   server toggling.
 - [The MCP server page](mcp-server), for the config block, tool list, environment variables
   and engine-download behavior.
-- [feder-cr/invisible_playwright_mcp](https://github.com/feder-cr/invisible_playwright_mcp), plus its README in
+- [oss-invisible/playwright_mcp](https://github.com/oss-invisible/playwright_mcp), plus its README in
   this repository, for platform support, the real-input-events behavior and
   the shared engine cache.
 
@@ -187,7 +187,7 @@ All retrieved 2026-09-03.
 
 ---
 
-*From the [invisible_playwright_mcp](https://github.com/feder-cr/invisible_playwright_mcp) wiki. The strongest
+*From the [invisible_playwright_mcp](https://github.com/oss-invisible/playwright_mcp) wiki. The strongest
 Cursor use the maintainer has seen is the least glamorous: the agent filling
 out your own half-built form, badly, and telling you exactly where it broke.*
 
